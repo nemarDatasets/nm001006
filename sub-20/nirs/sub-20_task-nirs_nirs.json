@@ -1,0 +1,11 @@
+{
+  "TaskName": "nirs",
+  "SamplingFrequency": 10.0264,
+  "NIRSChannelCount": 54,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 3614.53,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis Medical Systems B.V.",
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array"
+}
