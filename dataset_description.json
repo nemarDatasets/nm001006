@@ -1,9 +1,9 @@
 {
   "Name": "Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC0-1.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Authors": [
     "Tenzing Dolmans",
     "Mannes Poel",
@@ -23,5 +23,15 @@
       "DOI": "doi:10.4121/12932801"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF); no signal processing added."
+    }
+  ]
 }

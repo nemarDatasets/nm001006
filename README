@@ -1,7 +1,9 @@
 # Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked
 
 BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC0-1.0**.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
+- Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities.
 ## Source & Attribution
 
 - **Source URL:** https://data.4tu.nl/articles/_/12932801/1

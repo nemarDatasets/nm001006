@@ -1,3 +1,5 @@
+1.0.2 2026-11-28
+  - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 1.0.1 2026-11-28
   - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
   - SNIRF files: HbO/HbR columns in /nirs/data1 reordered by source-detector pair. channels.tsv rows follow the same order.
