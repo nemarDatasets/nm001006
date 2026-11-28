@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked",
-  "description": "A BIDS-formatted fNIRS dataset of multimodal physiological recordings collected to study perceived mental workload detection. The data accompany work on classifying perceived mental workload with intermediate-fusion multimodal deep learning. HbO and HbR concentration data are provided in SNIRF files.",
+  "description": "A BIDS-formatted fNIRS dataset of oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, collected to study perceived mental workload detection with multimodal physiological data and deep learning. The data are a conversion of the public 4TU.ResearchData release to SNIRF with the released values unchanged. The dataset supports research on workload classification with intermediate-fusion multimodal deep learning.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Tenzing Dolmans": {},
     "Mannes Poel": {},
@@ -25,7 +25,7 @@
       "term": "multimodal physiological data"
     },
     {
-      "term": "SNIRF"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -56,7 +56,7 @@
     "nirs"
   ],
   "sizes": [
-    "323 MB (23 files)"
+    "644 MB (45 files)"
   ],
   "formats": [
     ".json",
@@ -64,5 +64,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0e992e1b641093e720aa19b716edf83fd1dcddae1345f272590f28eee465aebf"
+  "source_hash": "938c77053bf29732d761639e0c4cda4770861c509d119f699d93d4d3252d3970"
 }
