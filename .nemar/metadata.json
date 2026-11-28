@@ -1,12 +1,33 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked",
+  "description": "A BIDS-formatted fNIRS dataset of multimodal physiological recordings collected to study perceived mental workload detection. The data accompany work on classifying perceived mental workload with intermediate-fusion multimodal deep learning. HbO and HbR concentration data are provided in SNIRF files.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Tenzing Dolmans": {},
     "Mannes Poel": {},
     "Jan-Willem van 't Klooster": {},
     "Bernard P. Veldkamp": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "deep learning"
+    },
+    {
+      "term": "multimodal physiological data"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.4121/12932801",
@@ -29,14 +50,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "323 MB (23 files)"
   ],
@@ -46,23 +64,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted fNIRS dataset of multimodal physiological recordings collected to detect perceived mental workload. It accompanies work on intermediate-fusion multimodal deep learning for workload classification. The data are redistributed from the original 4TU.ResearchData release.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "mental workload"
-    },
-    {
-      "term": "multimodal physiological data"
-    },
-    {
-      "term": "deep learning"
-    },
-    {
-      "term": "classification"
-    }
-  ],
-  "source_hash": "df3bb2602f407133c1e94e0b127ef7af256af8c3ef9946eb56fb8da6bcb112ed"
+  "source_hash": "0e992e1b641093e720aa19b716edf83fd1dcddae1345f272590f28eee465aebf"
 }
