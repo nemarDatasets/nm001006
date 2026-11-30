@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked",
-  "description": "A BIDS-formatted fNIRS dataset of oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, collected to study perceived mental workload detection with multimodal physiological data and deep learning. The data are a conversion of the public 4TU.ResearchData release to SNIRF with the released values unchanged. The dataset supports research on workload classification with intermediate-fusion multimodal deep learning.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 22 participants who solved verbal logic (zebra) puzzles of varying difficulty and rated each puzzle's difficulty, to study perceived mental workload. It is a BIDS-NIRS (SNIRF) conversion of the public 4TU.ResearchData release and holds oxygenated and deoxygenated haemoglobin concentration changes for 27 channels, with events. The original study also recorded photoplethysmography, galvanic skin response and eye tracking, which are not part of this deposit.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,13 +19,16 @@
       "term": "mental workload"
     },
     {
-      "term": "deep learning"
+      "term": "logic puzzles"
+    },
+    {
+      "term": "hemoglobin"
     },
     {
       "term": "multimodal physiological data"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "deep learning"
     }
   ],
   "related_identifiers": [
@@ -64,5 +67,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "938c77053bf29732d761639e0c4cda4770861c509d119f699d93d4d3252d3970"
+  "methods_description": "Participants solved up to five zebra puzzles in random order within one hour and rated each puzzle's difficulty from 1 to 7. Data streams were recorded with LabStreamingLayer. fNIRS was acquired with an Artinis Brite24 (27 channels, 10 transmitters, 8 receivers, 756 and 853 nm, 10 Hz). The acquisition software computed HbO and HbR values, which are stored unchanged in SNIRF files.",
+  "source_hash": "1a26d71358b31d0a2204660cf929437e017086646ee4f21bc4aecd5f1f2a29a4"
 }
