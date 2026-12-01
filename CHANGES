@@ -1,3 +1,10 @@
+1.0.4 2026-12-01
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-30
   - README: overview added (workload task and recording procedure, aggregate cohort, source release 4TU doi:10.4121/12932801 v1 and its raw recordings, and the fNIRS-only SNIRF files of this deposit).
   - No data file changed.

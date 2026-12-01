@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Authors": [
     "Tenzing Dolmans",
     "Mannes Poel",
@@ -20,7 +20,7 @@
   "SourceDatasets": [
     {
       "URL": "https://data.4tu.nl/articles/_/12932801/1",
-      "DOI": "doi:10.4121/12932801"
+      "DOI": "10.4121/12932801"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
