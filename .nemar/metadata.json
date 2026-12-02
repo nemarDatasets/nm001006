@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 22 participants who solved verbal logic (zebra) puzzles and rated each puzzle's difficulty, to study perceived mental workload. It contains oxygenated and deoxygenated haemoglobin concentration changes for 27 channels, converted unchanged to BIDS-NIRS (SNIRF) from the original 4TU.ResearchData release. Photoplethysmography, galvanic skin response and eye tracking from the original multimodal study are not included.",
-  "methods_description": "Data were collected in June/July 2020 at the University of Twente. Participants solved up to five zebra puzzles in random order within one hour and rated each puzzle's difficulty from 1 to 7. fNIRS was recorded with an Artinis Brite24 (27 channels, 10 transmitters, 8 receivers, 756 and 853 nm, 10 Hz) and streamed with LabStreamingLayer alongside other physiological modalities. HbO and HbR values were computed by the acquisition software.",
+  "description": "A BIDS-NIRS conversion of the fNIRS component of a multimodal dataset on perceived mental workload. Twenty-two participants solved verbal logic (zebra) puzzles and rated each puzzle's difficulty, while oxygenated and deoxygenated haemoglobin concentration changes were recorded with a 27-channel Artinis Brite24 system at about 10 Hz. The deposit contains only the fNIRS signals as SNIRF files, converted unchanged from the 4TU.ResearchData release.",
+  "methods_description": "Data were collected in June/July 2020 at the University of Twente. Participants solved up to five zebra puzzles in random order within one hour and rated each puzzle's difficulty from 1 to 7. Modalities were streamed with LabStreamingLayer. fNIRS was recorded with an Artinis Brite24 (27 channels, 10 transmitters, 8 receivers, 756 and 853 nm, 10 Hz). The source release also contained PPG, GSR and eye tracking, which are not included here.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,18 +20,18 @@
       "term": "mental workload"
     },
     {
-      "term": "logic puzzles"
-    },
-    {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "multimodal physiological data"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "logic puzzles"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "multimodal physiological data"
     }
   ],
   "related_identifiers": [
@@ -54,6 +54,11 @@
       "identifier": "https://nemar.org/dataset/nm001006",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.4121/12932801.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -70,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6447ce736df8cda9d2be0dcd323ab9e98879605424d0b602cba404e169111003"
+  "source_hash": "0f42ef5e0869e87e5cb5fd5550d4fa98af9692308f5f8763be1303576c3b5f2b"
 }
