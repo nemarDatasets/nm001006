@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "Authors": [
     "Tenzing Dolmans",
     "Mannes Poel",
@@ -14,13 +14,15 @@
     "The studies involving human participants were reviewed and approved by University of Twente Behavioural, Management and Social Sciences Ethics Committee. The patients/participants provided their written informed consent to participate in this study. (europepmc:PMC7829255 (doi:10.3389/fnhum.2020.609096))"
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.4121/12932801.v1",
     "https://data.4tu.nl/articles/_/12932801/1",
     "https://doi.org/10.3389/fnhum.2020.609096"
   ],
   "SourceDatasets": [
     {
       "URL": "https://data.4tu.nl/articles/_/12932801/1",
-      "DOI": "10.4121/12932801"
+      "DOI": "10.4121/12932801.v1",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",

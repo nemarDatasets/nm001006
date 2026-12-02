@@ -1,3 +1,9 @@
+1.0.5 2026-12-02
+  - README: removed contradictory unconfirmed-licence caveat and confirmed CC0-1.0 matching 4TU.ResearchData version 1 (doi:10.4121/12932801.v1); retained the original author title including "GitHub Linked"; fixed At-a-glance cross-reference.
+  - SourceDatasets and ReferencesAndLinks: cited the versioned 4TU.ResearchData DOI 10.4121/12932801.v1 (version 1).
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-01
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
