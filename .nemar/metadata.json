@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Perceived Mental Workload Detection using Multimodal Physiological Data - Deep Learning, GitHub Linked",
-  "description": "A BIDS-NIRS conversion of the fNIRS component of a multimodal dataset on perceived mental workload. Twenty-two participants solved verbal logic (zebra) puzzles and rated each puzzle's difficulty, while oxygenated and deoxygenated haemoglobin concentration changes were recorded with a 27-channel Artinis Brite24 system at about 10 Hz. The deposit contains only the fNIRS signals as SNIRF files, converted unchanged from the 4TU.ResearchData release.",
-  "methods_description": "Data were collected in June/July 2020 at the University of Twente. Participants solved up to five zebra puzzles in random order within one hour and rated each puzzle's difficulty from 1 to 7. Modalities were streamed with LabStreamingLayer. fNIRS was recorded with an Artinis Brite24 (27 channels, 10 transmitters, 8 receivers, 756 and 853 nm, 10 Hz). The source release also contained PPG, GSR and eye tracking, which are not included here.",
+  "description": "A BIDS-NIRS conversion of fNIRS recordings from 22 participants who solved verbal logic (zebra) puzzles of varying difficulty and rated perceived mental workload. The data contain oxygenated and deoxygenated haemoglobin concentration changes from 27 channels, sampled at about 10 Hz, as released by the original 4TU.ResearchData deposit. The source study combined fNIRS with photoplethysmography, galvanic skin response and eye tracking for deep-learning-based workload classification, but only the fNIRS signals are included here.",
+  "methods_description": "Data were collected in June/July 2020 at the University of Twente. Participants solved up to five zebra puzzles in random order and rated each puzzle's difficulty from 1 to 7. fNIRS was recorded with an Artinis Brite24 (27 channels, 756 and 853 nm, 10 Hz) and streamed with LabStreamingLayer. HbO and HbR values were computed by the acquisition software.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,18 +20,16 @@
       "term": "mental workload"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "logic puzzles"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "multimodal physiological data"
     },
     {
-      "term": "multimodal physiological data"
+      "term": "deep learning"
+    },
+    {
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -71,9 +69,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0f42ef5e0869e87e5cb5fd5550d4fa98af9692308f5f8763be1303576c3b5f2b"
+  "source_hash": "6927a24ed5b754c147e9e3e89e34d794a32a71c77a13ed2e2a34676ea11d4dc5"
 }
